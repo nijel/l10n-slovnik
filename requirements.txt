@@ -1,2 +1,2 @@
 lxml==6.2.1
-translate-toolkit==3.21.0
+translate-toolkit==3.21.1
